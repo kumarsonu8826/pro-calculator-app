@@ -1,0 +1,101 @@
+/* ===== GLOBAL ===== */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #1f1c2c, #928dab);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    transition: 0.4s;
+}
+
+/* ===== DARK MODE ===== */
+body.dark {
+    background: linear-gradient(135deg, #000000, #434343);
+}
+
+/* ===== GLASS CONTAINER ===== */
+.glass-container {
+    display: flex;
+    width: 1100px;
+    height: 650px;
+    backdrop-filter: blur(20px);
+    background: rgba(255,255,255,0.1);
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    overflow: hidden;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+    width: 300px;
+    background: rgba(0,0,0,0.4);
+    color: white;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.sidebar h3 {
+    text-align: center;
+}
+
+/* ===== MAIN AREA ===== */
+.main {
+    flex: 1;
+    padding: 30px;
+    color: white;
+}
+
+/* ===== DISPLAY ===== */
+#display {
+    width: 100%;
+    padding: 15px;
+    font-size: 24px;
+    border-radius: 10px;
+    border: none;
+    margin-bottom: 20px;
+}
+
+/* ===== BUTTON GRID ===== */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+}
+
+.buttons button {
+    padding: 15px;
+    font-size: 16px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+    background: rgba(255,255,255,0.2);
+    color: white;
+}
+
+/* 🔥 ANIMATED HOVER */
+.buttons button:hover {
+    transform: scale(1.1);
+    background: #00c6ff;
+}
+
+/* 🔥 ACTIVE CLICK EFFECT */
+.buttons button:active {
+    transform: scale(0.9);
+}
+
+/* ===== TOP BAR ===== */
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.toggle-btn {
+    background: #00c6ff;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
